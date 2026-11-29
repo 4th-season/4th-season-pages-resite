@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-141",
+  "slug": "illusion-of-control",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/illusion-of-control-cover.webp",
+  "marker": "RESITE-RS141-ILLUSION-OF-CONTROL-20261129-001",
+  "job_id": "RESITE-RS141-ILLUSION-OF-CONTROL-20261129-001"
+}
