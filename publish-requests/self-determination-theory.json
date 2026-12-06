@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-555",
+  "slug": "self-determination-theory",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/self-determination-theory-cover.webp",
+  "marker": "RESITE-RS555-SELF-DETERMINATION-THEORY-20261206-001",
+  "job_id": "RESITE-RS555-SELF-DETERMINATION-THEORY-20261206-001"
+}
