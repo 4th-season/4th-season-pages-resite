@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-144",
+  "slug": "clustering-illusion",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/clustering-illusion-cover.webp",
+  "marker": "RESITE-RS144-CLUSTERING-ILLUSION-20261216-001",
+  "job_id": "RESITE-RS144-CLUSTERING-ILLUSION-20261216-001"
+}
