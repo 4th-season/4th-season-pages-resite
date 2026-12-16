@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-143",
+  "slug": "horn-effect",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/horn-effect-cover.webp",
+  "marker": "RESITE-RS143-HORN-EFFECT-20261216-001",
+  "job_id": "RESITE-RS143-HORN-EFFECT-20261216-001"
+}
