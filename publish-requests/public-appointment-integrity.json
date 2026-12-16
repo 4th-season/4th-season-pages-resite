@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-557",
+  "slug": "public-appointment-integrity",
+  "parent_map": "world/resite/power-institutions",
+  "cover": "assets/resite/public-appointment-integrity-cover.webp",
+  "marker": "RESITE_RS557_PUBLIC_APPOINTMENT_INTEGRITY_20261216_001",
+  "job_id": "RESITE-RS557-PUBLIC-APPOINTMENT-INTEGRITY-20261216-001"
+}
