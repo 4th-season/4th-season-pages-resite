@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-558",
+  "slug": "regulatory-capture",
+  "parent_map": "world/resite/power-institutions",
+  "cover": "assets/resite/regulatory-capture-cover.webp",
+  "marker": "RESITE-RS558-REGULATORY-CAPTURE-20261216-001",
+  "job_id": "RESITE-RS558-REGULATORY-CAPTURE-20261216-001"
+}
