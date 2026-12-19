@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-146",
+  "slug": "post-decision-rationalization",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/post-decision-rationalization-cover.webp",
+  "marker": "RESITE-RS146-POST-DECISION-RATIONALIZATION-20261219-001",
+  "job_id": "RESITE-RS146-POST-DECISION-RATIONALIZATION-20261219-001"
+}

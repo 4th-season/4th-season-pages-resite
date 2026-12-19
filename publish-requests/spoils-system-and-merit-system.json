@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-560",
+  "slug": "spoils-system-and-merit-system",
+  "parent_map": "world/resite/power-institutions",
+  "cover": "assets/resite/spoils-system-and-merit-system-cover.webp",
+  "marker": "RESITE-RS560-SPOILS-SYSTEM-AND-MERIT-SYSTEM-20261219-001",
+  "job_id": "RESITE-RS560-SPOILS-SYSTEM-AND-MERIT-SYSTEM-20261219-001"
+}
