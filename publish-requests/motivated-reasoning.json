@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-562",
+  "slug": "motivated-reasoning",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/motivated-reasoning-cover.webp",
+  "marker": "RESITE-RS562-MOTIVATED-REASONING-20261220-001",
+  "job_id": "RESITE-RS562-MOTIVATED-REASONING-20261220-001"
+}

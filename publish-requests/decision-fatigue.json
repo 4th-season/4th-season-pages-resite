@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-149",
+  "slug": "decision-fatigue",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/decision-fatigue-cover.webp",
+  "marker": "RESITE-RS149-DECISION-FATIGUE-20261220-001",
+  "job_id": "RESITE-RS149-DECISION-FATIGUE-20261220-001"
+}
