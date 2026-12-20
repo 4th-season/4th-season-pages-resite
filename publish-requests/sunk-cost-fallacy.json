@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-147",
+  "slug": "sunk-cost-fallacy",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/sunk-cost-fallacy-cover.webp",
+  "marker": "RESITE-RS147-SUNK-COST-FALLACY-20261220-001",
+  "job_id": "RESITE-RS147-SUNK-COST-FALLACY-20261220-001"
+}

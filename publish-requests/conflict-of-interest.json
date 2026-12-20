@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-561",
+  "slug": "conflict-of-interest",
+  "parent_map": "world/resite/power-institutions",
+  "cover": "assets/resite/conflict-of-interest-cover.webp",
+  "marker": "RESITE-RS561-CONFLICT-OF-INTEREST-20261220-001",
+  "job_id": "RESITE-RS561-CONFLICT-OF-INTEREST-20261220-001"
+}
