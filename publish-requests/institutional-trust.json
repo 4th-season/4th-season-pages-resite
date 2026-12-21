@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-563",
+  "slug": "institutional-trust",
+  "parent_map": "world/resite/power-institutions",
+  "cover": "assets/resite/institutional-trust-cover.webp",
+  "marker": "RESITE_RS563_INSTITUTIONAL_TRUST_V1_20261221_001",
+  "job_id": "RESITE-RS563-INSTITUTIONAL-TRUST-V1-20261221-001"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-150",
+  "slug": "loss-aversion",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/loss-aversion-cover.webp",
+  "marker": "RESITE_RS150_LOSS_AVERSION_V1_20261221_001",
+  "job_id": "RESITE-RS150-LOSS-AVERSION-V1-20261221-001"
+}
