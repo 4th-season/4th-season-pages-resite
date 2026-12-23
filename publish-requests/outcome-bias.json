@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-151",
+  "slug": "outcome-bias",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/outcome-bias-cover.webp",
+  "marker": "RESITE_RS151_OUTCOME_BIAS_V1_20261223_001",
+  "job_id": "RESITE-RS151-OUTCOME-BIAS-V1-20261223-001"
+}

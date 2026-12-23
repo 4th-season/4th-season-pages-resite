@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-152",
+  "slug": "base-rate-neglect",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/base-rate-neglect-cover.webp",
+  "marker": "RESITE_RS152_BASE_RATE_NEGLECT_V1_20261223_001",
+  "job_id": "RESITE-RS152-BASE-RATE-NEGLECT-V1-20261223-001"
+}
