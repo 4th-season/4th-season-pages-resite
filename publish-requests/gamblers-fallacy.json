@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-154",
+  "slug": "gamblers-fallacy",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/gamblers-fallacy-cover.webp",
+  "marker": "RESITE_RS154_GAMBLERS_FALLACY_V1_20261224_001",
+  "job_id": "RESITE-RS154-GAMBLERS-FALLACY-V1-20261224-001"
+}
