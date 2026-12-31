@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-158",
+  "slug": "paradox-of-choice",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/paradox-of-choice-cover.webp",
+  "marker": "RESITE_RS158_PARADOX_OF_CHOICE_V1_20261231_001",
+  "job_id": "RESITE-RS158-PARADOX-OF-CHOICE-V1-20261231-001"
+}
