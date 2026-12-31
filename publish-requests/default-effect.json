@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-155",
+  "slug": "default-effect",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/default-effect-cover.webp",
+  "marker": "RESITE_RS155_DEFAULT_EFFECT_V1_20261231_001",
+  "job_id": "RESITE-RS155-DEFAULT-EFFECT-V1-20261231-001"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RESITE-RS-156",
+  "slug": "zero-price-effect",
+  "parent_map": "world/resite/social-psychology",
+  "cover": "assets/resite/zero-price-effect-cover.webp",
+  "marker": "RESITE_RS156_ZERO_PRICE_EFFECT_V1_20261231_001",
+  "job_id": "RESITE-RS156-ZERO-PRICE-EFFECT-V1-20261231-001"
+}
